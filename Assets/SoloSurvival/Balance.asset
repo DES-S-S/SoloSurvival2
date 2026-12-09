@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d612c391fe4d7784aaad74845aefb838, type: 3}
+  m_Name: Balance
+  m_EditorClassIdentifier: Assembly-CSharp::SoloSurvival.BalanceConfig
+  unitInWorld: 1.7777778
+  playerMaxHP: 100
+  playerWalkSpeed: 2
+  playerRunSpeed: 3
+  playerHitInvulnerability: 0.5
+  staminaMax: 100
+  staminaRunDrain: 18
+  staminaRegen: 24
+  staminaRegenDelay: 0.8
+  staminaRunAgainAt: 25
+  zombieMinHP: 80
+  zombieMaxHP: 120
+  zombieSpeed: 2.4
+  zombiePatrolFactor: 0.6
+  zombieSuspicionFactor: 0.8
+  zombieDamage: 30
+  zombieDamageSpread: 5
+  zombieAttackCooldown: 1
+  zombieTouchDistance: 0.8
+  sightDay: 15
+  sightNight: 10
+  runSightMultiplier: 1.5
+  sightInBush: 1.6
+  fieldOfViewHalf: 43
+  walkNoise: 2
+  runNoise: 8.5
+  doorNoise: 2
+  pistolDamageMin: 40
+  pistolDamageMax: 70
+  pistolFireRate: 120
+  pistolRange: 12
+  startAmmo: 8
+  ammoBoxRounds: 12
+  magazineSize: 7
+  reloadTime: 1.6
+  aimRaiseTime: 0.18
+  aimMoveFactor: 0.6
+  startAtNight: 1
+  randomStartTime: 1
+  dayLength: 120
+  nightLength: 120
+  transitionTime: 10
